@@ -6,7 +6,7 @@ Ce travail résulte d’une collaboration entre plusieurs étudiants : *Alvarez 
 
 # Objectif : 
 
-Il a pour objectif de mettre en pratique les notions abordées en travaux pratiques ainsi que lors des cours magistraux mélant ainsi l’analyse de jeux de données RNASeq et l'approfondissement de notre maîtrise du logiciel RStudio.
+Il a pour objectif de mettre en pratique les notions abordées en travaux pratiques ainsi que lors des cours magistraux mélant ainsi l’analyse de jeux de données protéomiques et l'approfondissement de notre maîtrise du logiciel RStudio.
 
 Ce projet a permit de réaliser une analyse exploratoire et différentielle d’un jeu de données de quantification de protéines (fichier fourni au format .csv, nommé data_proteo.csv) issu de cellules du foie comprenant six échantillons. Au total, 2000 protéines ont été quantifiées.
 Les échantillons ont été répartis en deux conditions expérimentales : une condition contrôle (cellules du foie non traitées par une drogue) et une condition malade (cellules du foie traitées par une drogue), chacune comprenant trois réplicats techniques.
