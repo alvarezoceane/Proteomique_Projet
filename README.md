@@ -1,8 +1,8 @@
 # Contexte : 
 
-Ce projet s’inscrit dans le cadre de l’UE **Traitement des Données Post-génomiques** dirigée par ***Raphael Mourad***, suivie au cours du second semestre du master 1 BBS (Bio-informatiques et biologie des Systèmes). 
+Ce projet s’inscrit dans le cadre de l’UE **Traitement des Données Post-génomiques** dirigée par ***Raphael Mourad***, suivie au cours du second semestre du master 1 BBS (Bio-informatiques et biologie des Systèmes) à **l'Université de Toulouse**. 
 
-Ce travail résulte d’une collaboration entre plusieurs étudiants : Alvarez Océane, Laroussi Bachri, Mancel Gwenaelle et Georges Milo.
+Ce travail résulte d’une collaboration entre plusieurs étudiants : *Alvarez Océane*, *Laroussi Bachri*, *Mancel Gwenaelle* et *Georges Milo*.
 
 # Objectif : 
 
@@ -19,6 +19,9 @@ En conclusion, ce projet a permis d'analyser des données protéomiques avec R, 
 Les analyses exploratoires (incluant l’expression des cinq premières protéines ainsi que les ACP réalisées sur les échantillons et sur les protéines) indiquent une bonne cohérence entre les échantillons et leurs réplicats. Elles montrent également que le premier axe principal (PC1) concentre la majeure partie de la variance.
 Le volcano plot a permis d'identifier plusieurs protéines présentant une surexpression ou une sous-expression significative entre les conditions, tandis que la heatmap a mis en évidence des clusters de protéines dont le profil d'expression diffÃ¨re selon le traitement. Ces observations suggÃ¨rent que certaines protÃ©ines pourraient Ãªtre impliquÃ©es dans la rÃ©ponse des cellules au traitement, mais leur rÃ´le exact ne peut Ãªtre dÃ©terminÃ© Ã  partir de ce seul jeu de donnÃ©es. 
 
+# Organisation du dépôt :
+
+Sur ce git, vous pourrez retrouver un répertoire **report** contenant le rapport du projet, un dossier **data** contenant le csv avec les donénes protéomiques et un répertoire **code_R** où se trouve tout le code du projet.
 
 # Language :
 
