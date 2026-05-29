@@ -17,7 +17,7 @@ Endin, ce projet vise à visualiser la structure globale des données, à mettre
 
 En conclusion, ce projet a permis d'analyser des données protéomiques avec R, en explorant les variations d'expression des 2000 protéines entre deux conditions expérimentales.
 Les analyses exploratoires (incluant l’expression des cinq premières protéines ainsi que les ACP réalisées sur les échantillons et sur les protéines) indiquent une bonne cohérence entre les échantillons et leurs réplicats. Elles montrent également que le premier axe principal (PC1) concentre la majeure partie de la variance.
-Le volcano plot a permis d'identifier plusieurs protéines présentant une surexpression ou une sous-expression significative entre les conditions, tandis que la heatmap a mis en évidence des clusters de protéines dont le profil d'expression diffÃ¨re selon le traitement. Ces observations suggÃ¨rent que certaines protÃ©ines pourraient Ãªtre impliquÃ©es dans la rÃ©ponse des cellules au traitement, mais leur rÃ´le exact ne peut Ãªtre dÃ©terminÃ© Ã  partir de ce seul jeu de donnÃ©es. 
+Le volcano plot a permis d'identifier plusieurs protéines présentant une surexpression ou une sous-expression significative entre les conditions, tandis que la heatmap a mis en évidence des clusters de protéines dont le profil d'expression diffère selon le traitement. Ces observations suggèrent que certaines protéines pourraient être impliquées dans la réponse des cellules au traitement, mais leur rôle exact ne peut être déterminé à partir de ce seul jeu de données. 
 
 # Organisation du dépôt :
 
