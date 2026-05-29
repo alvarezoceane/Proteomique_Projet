@@ -15,10 +15,9 @@ Endin, ce projet vise à visualiser la structure globale des données, à mettre
 
 # Conclusions :
 
-
-En conclusion, ce projet a permis de mettre en pratique lâ€™analyse de donnÃ©es avec RStudio, en explorant les variations dâ€™expression des 2000 protÃ©ines entre deux conditions expÃ©rimentales.
-Les analyses exploratoires, notamment lâ€™expression des cinq premiÃ¨res protÃ©ines et les ACP des Ã©chantillons et des protÃ©ines, ont montrÃ© que les Ã©chantillons et les rÃ©plicats expÃ©rimentaux prÃ©sentent une bonne cohÃ©rence et que lâ€™axe principal (PC1) capture la majeure partie de la variance.
-Le volcano plot a permis dâ€™identifier plusieurs protÃ©ines prÃ©sentant une surexpression ou une sous-expression significative entre les conditions, tandis que la heatmap a mis en Ã©vidence des clusters de protÃ©ines dont le profil dâ€™expression diffÃ¨re selon le traitement. Ces observations suggÃ¨rent que certaines protÃ©ines pourraient Ãªtre impliquÃ©es dans la rÃ©ponse des cellules au traitement, mais leur rÃ´le exact ne peut Ãªtre dÃ©terminÃ© Ã  partir de ce seul jeu de donnÃ©es. 
+En conclusion, ce projet a permis d'analyser des données protéomiques avec R, en explorant les variations d'expression des 2000 protéines entre deux conditions expérimentales.
+Les analyses exploratoires (incluant l’expression des cinq premières protéines ainsi que les ACP réalisées sur les échantillons et sur les protéines) indiquent une bonne cohérence entre les échantillons et leurs réplicats. Elles montrent également que le premier axe principal (PC1) concentre la majeure partie de la variance.
+Le volcano plot a permis d'identifier plusieurs protéines présentant une surexpression ou une sous-expression significative entre les conditions, tandis que la heatmap a mis en évidence des clusters de protéines dont le profil d'expression diffÃ¨re selon le traitement. Ces observations suggÃ¨rent que certaines protÃ©ines pourraient Ãªtre impliquÃ©es dans la rÃ©ponse des cellules au traitement, mais leur rÃ´le exact ne peut Ãªtre dÃ©terminÃ© Ã  partir de ce seul jeu de donnÃ©es. 
 
 
 # Language :
