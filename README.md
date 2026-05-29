@@ -21,7 +21,7 @@ Le volcano plot a permis d'identifier plusieurs protéines présentant une surex
 
 # Organisation du dépôt :
 
-Sur ce git, vous pourrez retrouver un répertoire **report** contenant le rapport du projet, un dossier **data** contenant le csv avec les donénes protéomiques et un répertoire **code_R** où se trouve tout le code du projet.
+Sur ce git, vous pourrez retrouver un répertoire **report** contenant le rapport du projet avec les analyses, les conclusions et les figures (ACP, Heatmap, Volcanoplot), un dossier **data** contenant le csv avec les données protéomiques et un répertoire **code_R** où se trouve tout le code du projet.
 
 # Language :
 
