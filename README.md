@@ -13,6 +13,14 @@ Les échantillons ont été répartis en deux conditions expérimentales : une c
 
 Endin, ce projet vise à visualiser la structure globale des données, à mettre en évidence d’éventuelles différences d’expression protéique entre les conditions et à identifier les protéines significativement différentielles.
 
+# Conclusions :
+
+
+En conclusion, ce projet a permis de mettre en pratique lâ€™analyse de donnÃ©es avec RStudio, en explorant les variations dâ€™expression des 2000 protÃ©ines entre deux conditions expÃ©rimentales.
+Les analyses exploratoires, notamment lâ€™expression des cinq premiÃ¨res protÃ©ines et les ACP des Ã©chantillons et des protÃ©ines, ont montrÃ© que les Ã©chantillons et les rÃ©plicats expÃ©rimentaux prÃ©sentent une bonne cohÃ©rence et que lâ€™axe principal (PC1) capture la majeure partie de la variance.
+Le volcano plot a permis dâ€™identifier plusieurs protÃ©ines prÃ©sentant une surexpression ou une sous-expression significative entre les conditions, tandis que la heatmap a mis en Ã©vidence des clusters de protÃ©ines dont le profil dâ€™expression diffÃ¨re selon le traitement. Ces observations suggÃ¨rent que certaines protÃ©ines pourraient Ãªtre impliquÃ©es dans la rÃ©ponse des cellules au traitement, mais leur rÃ´le exact ne peut Ãªtre dÃ©terminÃ© Ã  partir de ce seul jeu de donnÃ©es. 
+
+
 # Language :
 
 Ce projet utilise le **language R**, via le logiciel RStudio.
